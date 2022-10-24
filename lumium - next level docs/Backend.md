@@ -1,5 +1,3 @@
-# Backend
-
 # ExpressJS
 
 We use an ExpressJS server.
