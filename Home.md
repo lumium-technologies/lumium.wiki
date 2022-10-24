@@ -6,8 +6,6 @@
 
 [Getting Started](lumium%20-%20next%20level%20docs%205804a146eda34b469f637eb98796be29/Getting%20Started%205f2b1217121c44088615d83f596d314c.md)
 
-[Engineering Guidelines](lumium%20-%20next%20level%20docs%205804a146eda34b469f637eb98796be29/Engineering%20Guidelines%202a39901d66b04dacbb6d18d56b95523b.md)
-
 [Development Lifecycle ](lumium%20-%20next%20level%20docs%205804a146eda34b469f637eb98796be29/Development%20Lifecycle%20c2b63f2092694326a50fd4d6c0cdef00.md)
 
 ## Testing
