@@ -4,9 +4,9 @@
 
 ---
 
-[Getting Started](lumium%20-%20next%20level%20docs/Getting%20Started.md)
+[Getting Started](wiki/Getting Started)
 
-[Development Lifecycle ](lumium%20-%20next%20level%20docs%205804a146eda34b469f637eb98796be29/Development%20Lifecycle%20c2b63f2092694326a50fd4d6c0cdef00.md)
+[Development Lifecycle](lumium%20-%20next%20level%20docs%205804a146eda34b469f637eb98796be29/Development%20Lifecycle%20c2b63f2092694326a50fd4d6c0cdef00.md)
 
 ## Testing
 
