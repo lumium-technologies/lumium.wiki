@@ -1,7 +1,3 @@
-# GitHub Actions
-
-# GitHub Actions
-
 We use GitHub Actions as the main CI runners for this project. It runs separate actions for unit and end-to-end tests for all parts of the application.
 
 # Nx Cloud Runners
