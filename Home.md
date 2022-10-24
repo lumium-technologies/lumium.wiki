@@ -26,7 +26,7 @@
 
 [[Backend|Backend]]
 
-[[Authentication & Authorization|Authentication \& Authorization]]
+[Authentication & Authorization](https://github.com/D3PSI/lumium/wiki/Authentication-&-Authorization)
 
 ## Infrastructure
 
