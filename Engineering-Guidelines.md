@@ -1,5 +1,3 @@
-# Engineering Guidelines
-
 <aside>
 💡 Use this template to create guidelines for all of the engineers on your team. Add a table of contents by typing `/table of` and pressing `enter`.
 
