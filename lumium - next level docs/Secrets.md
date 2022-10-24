@@ -1,5 +1,3 @@
-# Secrets
-
 In order to run tests and/or a full setup locally, one needs to have some secrets in their environment. These are the configuration values for `staging`:
 
 ```bash
