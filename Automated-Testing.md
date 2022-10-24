@@ -1,5 +1,3 @@
-# Automated Testing
-
 # Unit Tests
 
 Unit tests are managed by Jest and as of now are not implemented.
