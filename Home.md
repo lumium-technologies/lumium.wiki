@@ -26,7 +26,7 @@
 
 [[Backend|Backend]]
 
-[[Authentication & Authorization|Authentication & Authorization]]
+[[Authentication & Authorization|Authentication \& Authorization]]
 
 ## Infrastructure
 
@@ -39,5 +39,3 @@
 [[Nx Cloud|Nx Cloud]]
 
 [[Cloudflare|Cloudflare]]
-
-[[Secrets|Secrets]]
