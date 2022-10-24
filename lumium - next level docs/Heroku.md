@@ -1,5 +1,3 @@
-# Heroku
-
 # Environments
 
 On Heroku there are two pipelines, one for the frontend and one for the backend respectively. Both pipelines deploy source from the same monorepo, namely the repository below. Each pipeline defines two environments, one for staging and one for production. Each pipeline is also set up to use so called review-apps that get dynamically created and removed.
