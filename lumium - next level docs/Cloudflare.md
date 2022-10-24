@@ -1,5 +1,3 @@
-# Cloudflare
-
 # General
 
 All requests to the origin server at Heroku are proxied through Cloudflare. Cloudflare enforces various web standards, for example HSTS and the like. It also offers great analytics, including geolocation services. Cloudflare also caches requests, provides image optimization and in general speeds up page loading. Cloudflare also manages the application’s DNS and exposes an API to do so, which is very convenient and allows to, for example, generate review app DNS entries dynamically.
