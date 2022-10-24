@@ -1,5 +1,3 @@
-# How to QA
-
 # Processes
 
 ### Making Code Changes
