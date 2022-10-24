@@ -4,8 +4,6 @@ Unit tests are managed by Jest and as of now are not implemented.
 
 # End-to-end Tests
 
-For this section, secrets must be set as defined in [Secrets](Secrets%20c62f8d8eba244e9196e19455e7d894c3.md).
-
 E2E tests are managed by cypress and can be run from inside the `lumium-space` directory with 
 
 ```bash
