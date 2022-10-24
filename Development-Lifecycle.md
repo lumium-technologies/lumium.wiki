@@ -1,4 +1,4 @@
-# 1. Create a branch off of `master`
+# 1. Create a branch off of `develop`
 
 Name the branch with your first name pre-pended:
 `leslie/cool-feature`
