@@ -1,5 +1,3 @@
-# Code Reviews
-
 # Preparing Code for Review
 
 Preparation sets your reviewers up for success.
