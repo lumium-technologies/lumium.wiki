@@ -1,5 +1,3 @@
-# React
-
 # TypeScript
 
 We use React with TypeScript for our frontend codebase. 
