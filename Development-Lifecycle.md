@@ -1,5 +1,3 @@
-# Development Lifecycle
-
 # 1. Create a branch off of `master`
 
 Name the branch with your first name pre-pended:
