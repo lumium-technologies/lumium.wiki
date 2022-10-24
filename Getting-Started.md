@@ -1,5 +1,3 @@
-# Getting Started
-
 # Getting the source
 
 ```bash
