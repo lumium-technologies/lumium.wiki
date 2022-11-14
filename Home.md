@@ -36,6 +36,4 @@
 
 [[GitHub Actions|GitHub Actions]]
 
-[[Nx Cloud|Nx Cloud]]
-
 [[Cloudflare|Cloudflare]]
